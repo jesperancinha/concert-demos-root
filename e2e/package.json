@@ -23,6 +23,6 @@
   "devDependencies": {
     "cypress": "15.18.1",
     "ts-node": "^10.9.2",
-    "typescript": "^5.9.3"
+    "typescript": "^7.1.2"
   }
 }
